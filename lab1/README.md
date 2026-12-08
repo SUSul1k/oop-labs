@@ -4,4 +4,3 @@
 
 - task1_variant_v.cpp — задание 1.
 - task2_library.cpp — задание 2.
-- tests.cpp — проверки.

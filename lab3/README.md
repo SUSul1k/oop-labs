@@ -4,4 +4,3 @@
 
 - task1.cpp — классы детали и сборки.
 - task2.cpp — классы Base и Derived.
-- tests.cpp — проверки.
