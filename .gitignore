@@ -1,0 +1,23 @@
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+*.ilk
+*.a
+*.lib
+*.so
+*.dylib
+*.out
+
+# Build folders and editor settings
+build/
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+__pycache__/
+*.pyc
+.DS_Store
